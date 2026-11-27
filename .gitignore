@@ -1,0 +1,7 @@
+# Hosted separately on a private website repo; keep local but out of the public repo
+index.html
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
